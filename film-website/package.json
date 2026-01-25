@@ -1,0 +1,91 @@
+{
+  "name": "dewiri-film-website",
+  "version": "1.0.0",
+  "description": "الموقع الرسمي لفيلم يا مرايتي.. يا مرايتي.. مين أوحش مني! - El Dewiri Studio",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "npx live-server --port=8000",
+    "build": "npm run validate",
+    "validate": "node scripts/validate.js",
+    "deploy": "npm run build && npm run deploy:gh",
+    "deploy:gh": "gh-pages -d .",
+    "backup": "node scripts/backup.js",
+    "compress": "node scripts/compress.js"
+  },
+  "keywords": [
+    "film",
+    "cinema",
+    "egyptian-cinema",
+    "drama",
+    "psychological",
+    "el-dewiri-studio",
+    "tarak-el-dewiri",
+    "arabic-film",
+    "mirror",
+    "feminine-perspective"
+  ],
+  "author": {
+    "name": "MiniMax Agent",
+    "email": "admin@dewiristudio.com"
+  },
+  "contributors": [
+    {
+      "name": "طارق الدويري",
+      "role": "المخرج والمنتج",
+      "email": "tarekdewiri2017@gmail.com"
+    }
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dewiri-film-website/dewiri-film-website.git"
+  },
+  "homepage": "https://dewiri-film-website.github.io",
+  "bugs": {
+    "url": "https://github.com/dewiri-film-website/dewiri-film-website/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "devDependencies": {
+    "gh-pages": "^6.0.0",
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {},
+  "files": [
+    "index.html",
+    "admin.html",
+    "assets/",
+    "styles/",
+    "scripts/",
+    "data.json",
+    "README.md",
+    "ADMIN-GUIDE.md",
+    "QUICK-ADMIN-GUIDE.md",
+    "HOSTING-GUIDE.md",
+    "sitemap.xml",
+    "robots.txt"
+  ],
+  "config": {
+    "port": 8000,
+    "host": "localhost"
+  },
+  "metals": {
+    "film": {
+      "titleAr": "يا مرايتي.. يا مرايتي.. مين أوحش مني!",
+      "titleEn": "Oh Mirror, Mirror... Who Is Worse Than Me!",
+      "director": "طارق الدويري",
+      "year": 2025,
+      "duration": "24:45",
+      "genre": "دراما نفسية",
+      "studio": "El Dewiri Studio"
+    }
+  }
+}

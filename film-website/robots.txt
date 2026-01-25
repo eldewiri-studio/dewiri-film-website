@@ -1,0 +1,56 @@
+User-agent: *
+Allow: /
+
+# الصفحات الرئيسية
+Allow: /index.html
+Allow: /#about
+Allow: /#director
+Allow: /#cast-crew
+Allow: /#gallery
+Allow: /#press
+Allow: /#contact
+
+# الموارد والصور
+Allow: /assets/
+Allow: /styles/
+Allow: /scripts/
+Allow: /data.json
+
+# ملفات مساعدة
+Allow: /README.md
+Allow: /sitemap.xml
+
+# لوحة التحكم - مسموحة ولكن مع تحذير
+Allow: /admin.html
+Allow: /scripts/admin.js
+Allow: /styles/admin.css
+Allow: /styles/notifications.css
+
+# لا تفهرس ملفات التطوير
+Disallow: /scripts/builder.js
+Disallow: /scripts/components.js
+Disallow: /scripts/templates.js
+Disallow: /styles/builder.css
+Disallow: /extract/
+Disallow: /results/
+Disallow: /tmp/
+
+# معلومات الموقع
+Sitemap: https://dewiri-film-website.github.io/sitemap.xml
+Crawl-delay: 1
+
+# دعم محركات البحث العربية
+User-agent: AhrefsBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# معلومات إضافية
+# موقع فيلم "يا مرايتي.. يا مرايتي.. مين أوحش مني!"
+# إنتاج: استوديو الدويري
+# المخرج: طارق الدويري
+# سنة الإنتاج: 2025

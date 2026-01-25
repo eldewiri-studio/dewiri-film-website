@@ -1,0 +1,132 @@
+{
+  "film": {
+    "titleAr": "يا مرايتي.. يا مرايتي.. مين أوحش مني!",
+    "titleEn": "Oh Mirror, Mirror... Who Is Worse Than Me!",
+    "duration": "24:45",
+    "year": "2025",
+    "genre": "دراما نفسية، مونولوج نسوي وجودي، كوميديا سوداء، فانتازيا",
+    "synopsisAr": "فيلم يستكشف الهوية والأنوثة من خلال منظور نسوي عميق، حيث تتواجه المرأة مع انعكاسها في المرآة في رحلة نفسية مكثفة تكشف عن التناقضات الداخلية والتحديات الاجتماعية. يقدم العمل رؤية سينمائية فنية تدمج بين الواقعية والرمزية، مستخدماً المرآة كعنصر سردي مركزي لاستكشاف مفاهيم الهوية والأنوثة والوجود.",
+    "synopsisEn": "A film that explores identity and femininity through a deep feminist perspective, where a woman confronts her reflection in the mirror in an intense psychological journey that reveals internal contradictions and social challenges. The work presents an artistic cinematic vision that merges realism and symbolism, using the mirror as a central narrative element to explore concepts of identity, femininity, and existence."
+  },
+  "director": {
+    "nameAr": "طارق الدويري",
+    "nameEn": "Tarek El Dewiri",
+    "award": "جائزة الدولة 2006",
+    "bioAr": "مخرج وكاتب مصري مبدع حاصل على جائزة الدولة للمسرح عام 2006، يتميز بأسلوبه الفني المميز وقدرته على استكشاف أعماق النفس البشرية من خلال أعماله. عمل في مجال المسرح والتلفزيون والسينما، واشتهر بأعماله التي تركز على المواضيع الاجتماعية والنفسية المعقدة، مع اهتمام خاص بقضايا المرأة والهوية. يملك رؤية فنية متطورة تمزج بين التقنيات التقليدية والحداثة، مما يجعل أعماله مميزة ومؤثرة في الوسط الفني المصري والعربي.",
+    "bioEn": "Innovative Egyptian director and screenwriter who received the State Award for Theater in 2006, distinguished by his distinctive artistic style and ability to explore the depths of the human soul through his works. He worked in theater, television, and cinema, known for his works focusing on complex social and psychological issues, with special interest in women's issues and identity. He possesses an advanced artistic vision that blends traditional techniques with modernity, making his works distinctive and influential in the Egyptian and Arab artistic scene."
+  },
+  "cast": [
+    {
+      "nameAr": "نادلين إميل",
+      "nameEn": "Nadine Emile",
+      "role": "Nousa",
+      "photo": null,
+      "descriptionAr": "ممثلة موهوبة تتميز بأدائها العاطفي القوي وقدرتها على تجسيد الشخصيات المعقدة",
+      "descriptionEn": "Talented actress distinguished by her strong emotional performance and ability to portray complex characters"
+    },
+    {
+      "nameAr": "شيماء فوزي",
+      "nameEn": "Shimaa Fawzy",
+      "role": "Rouka",
+      "photo": null,
+      "descriptionAr": "فنانة لها حضور متميز على المسرح والسينما، مع تركيز خاص على الأدوار النفسية",
+      "descriptionEn": "Artist with a distinguished presence in theater and cinema, with special focus on psychological roles"
+    },
+    {
+      "nameAr": "شذا شريت",
+      "nameEn": "Shaza Shereet",
+      "role": "Nouga",
+      "photo": null,
+      "descriptionAr": "ممثلة واعدة لها خبرة في المسرح التجريبي والسينما المستقلة",
+      "descriptionEn": "Promising actress with experience in experimental theater and independent cinema"
+    }
+  ],
+  "crew": [
+    {
+      "nameAr": "فريق التصوير",
+      "nameEn": "Cinematography Team",
+      "role": "التصوير السينمائي",
+      "photo": null,
+      "descriptionAr": "فريق تصوير متخصص في الإضاءة السينمائية والألوان"
+    },
+    {
+      "nameAr": "فريق الصوت",
+      "nameEn": "Sound Team", 
+      "role": "الصوتيات",
+      "photo": null,
+      "descriptionAr": "فريق متخصص في تسجيل الصوت والمكساج"
+    },
+    {
+      "nameAr": "فريق المونتاج",
+      "nameEn": "Editing Team",
+      "role": "المونتاج",
+      "photo": null,
+      "descriptionAr": "فريق المونتاج والانتاج المابعد"
+    }
+  ],
+  "pressKit": {
+    "summaryAr": "فيلم 'يا مرايتي.. يا مرايتي.. مين أوحش مني!' هو عمل فني عميق يستكشف أعماق النفس النسائية من خلال رحلة نفسية مميزة. يقدم المخرج tarek El Dewiri رؤية سينمائية فنية تمزج بين الواقعية والرمزية، مستخدماً المرآة كعنصر سردي مركزي. الفيلم يتناول مواضيع الهوية والأنوثة والوجود من خلال منظور نسوي أصيل، مما يجعله عملاً متميزاً في السينما العربية المعاصرة.",
+    "summaryEn": "The film 'Oh Mirror, Mirror... Who Is Worse Than Me!' is a deep artistic work that explores the depths of the feminine soul through a distinctive psychological journey. Director Tarek El Dewiri presents an artistic cinematic vision that merges realism and symbolism, using the mirror as a central narrative element. The film addresses issues of identity, femininity, and existence through an authentic feminist perspective, making it a distinguished work in contemporary Arab cinema.",
+    "productionAr": "تم إنتاج الفيلم في استوديو الدويري، وهو مؤسسة إنتاجية متخصصة في الأعمال الفنية المميزة. يتميز الاستوديو برؤيته الفنية المتطورة وقدرته على إنتاج أعمال تتناول المواضيع المعقدة بعمق فني. الفيلم من إنتاج 2025، ومدة عرضه 24 دقيقة و45 ثانية، وهو من تصنيف الدراما النفسية والفانتازيا.",
+    "productionEn": "The film was produced at El Dewiri Studio, a production institution specialized in distinguished artistic works. The studio is distinguished by its advanced artistic vision and ability to produce works that address complex issues with artistic depth. The film is a 2025 production, with a runtime of 24 minutes and 45 seconds, and is classified as psychological drama and fantasy."
+  },
+  "settings": {
+    "email1": "tarekdewiri2017@gmail.com",
+    "email2": "dewiristudio1999@gmail.com",
+    "phone1": "01224457888",
+    "phone2": "01285594006",
+    "defaultLanguage": "ar",
+    "primaryColor": "#C09A50",
+    "studioName": "استوديو الدويري",
+    "studioNameEn": "El Dewiri Studio",
+    "websiteUrl": "https://dewiri-film-website.github.io",
+    "socialMedia": {
+      "facebook": "",
+      "instagram": "",
+      "youtube": "",
+      "twitter": ""
+    }
+  },
+  "gallery": [
+    {
+      "src": "assets/images/poster.jpg",
+      "name": "البوستر الرسمي",
+      "category": "poster",
+      "description": "البوستر الرسمي للفيلم"
+    },
+    {
+      "src": "assets/images/hero-image.jpg", 
+      "name": "صورة البطل",
+      "category": "stills",
+      "description": "لقطة من الفيلم"
+    }
+  ],
+  "awards": [
+    {
+      "year": "2006",
+      "title": "جائزة الدولة للمسرح",
+      "recipient": "طارق الدويري",
+      "description": "جائزة الدولة للإنتاج المسرحي المتميز"
+    }
+  ],
+  "festival": {
+    "submissions": [
+      {
+        "festival": "مهرجان القاهرة السينمائي",
+        "year": "2025",
+        "status": "مقدم"
+      },
+      {
+        "festival": "مهرجان دبي السينمائي",
+        "year": "2025", 
+        "status": "مقدم"
+      }
+    ]
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-11-07T00:47:40Z",
+    "createdBy": "MiniMax Agent",
+    "description": "بيانات فيلم يا مرايتي.. يا مرايتي.. مين أوحش مني! - El Dewiri Studio"
+  }
+}

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة تحكم موقع فيلم مرايتي - El Dewiri Studio</title>
+    <link rel="stylesheet" href="styles/admin.css">
+    <link rel="stylesheet" href="styles/notifications.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Header -->
+        <header class="admin-header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <h1><i class="fas fa-film"></i> لوحة تحكم موقع فيلم مرايتي</h1>
+                    <p>El Dewiri Studio - Admin Panel</p>
+                </div>
+                <div class="header-actions">
+                    <button id="saveAllBtn" class="btn btn-success">
+                        <i class="fas fa-save"></i> حفظ جميع التغييرات
+                    </button>
+                    <button id="previewBtn" class="btn btn-primary">
+                        <i class="fas fa-eye"></i> معاينة الموقع
+                    </button>
+                    <button id="logoutBtn" class="btn btn-secondary">
+                        <i class="fas fa-sign-out-alt"></i> خروج
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="admin-nav">
+            <div class="nav-tabs">
+                <button class="nav-tab active" data-tab="film-info">
+                    <i class="fas fa-info-circle"></i> معلومات الفيلم
+                </button>
+                <button class="nav-tab" data-tab="director">
+                    <i class="fas fa-user-tie"></i> المخرج
+                </button>
+                <button class="nav-tab" data-tab="cast">
+                    <i class="fas fa-users"></i> فريق العمل
+                </button>
+                <button class="nav-tab" data-tab="gallery">
+                    <i class="fas fa-images"></i> معرض الصور
+                </button>
+                <button class="nav-tab" data-tab="press-kit">
+                    <i class="fas fa-file-alt"></i> الملف الصحفي
+                </button>
+                <button class="nav-tab" data-tab="settings">
+                    <i class="fas fa-cog"></i> الإعدادات
+                </button>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="admin-main">
+            
+            <!-- Film Information Tab -->
+            <div id="film-info" class="tab-content active">
+                <div class="tab-header">
+                    <h2><i class="fas fa-info-circle"></i> معلومات الفيلم الأساسية</h2>
+                    <p>تحديث المعلومات الأساسية للفيلم</p>
+                </div>
+                
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="filmTitleAr">العنوان العربي</label>
+                        <input type="text" id="filmTitleAr" placeholder="يا مرايتي.. يا مرايتي.. مين أوحش مني!">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="filmTitleEn">العنوان الإنجليزي</label>
+                        <input type="text" id="filmTitleEn" placeholder="Oh Mirror, Mirror... Who Is Worse Than Me!">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="filmDuration">المدة (دقيقة:ثانية)</label>
+                        <input type="text" id="filmDuration" placeholder="24:45">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="filmYear">سنة الإنتاج</label>
+                        <input type="text" id="filmYear" placeholder="2025">
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="filmGenre">التصنيف</label>
+                        <input type="text" id="filmGenre" placeholder="دراما نفسية، مونولوج نسوي وجودي، كوميديا سوداء، فانتازيا">
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="filmSynopsisAr">ملخص الفيلم (عربي)</label>
+                        <textarea id="filmSynopsisAr" rows="4" placeholder="وصف مختصر للفيلم"></textarea>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="filmSynopsisEn">ملخص الفيلم (إنجليزي)</label>
+                        <textarea id="filmSynopsisEn" rows="4" placeholder="Film description in English"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Director Tab -->
+            <div id="director" class="tab-content">
+                <div class="tab-header">
+                    <h2><i class="fas fa-user-tie"></i> معلومات المخرج</h2>
+                    <p>تحديث المعلومات الشخصية والمعلومات المهنية للمخرج</p>
+                </div>
+                
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="directorNameAr">الاسم (عربي)</label>
+                        <input type="text" id="directorNameAr" placeholder="طارق الدويري">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="directorNameEn">الاسم (إنجليزي)</label>
+                        <input type="text" id="directorNameEn" placeholder="Tarek El Dewiri">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="directorAward">الجوائز</label>
+                        <input type="text" id="directorAward" placeholder="جائزة الدولة 2006">
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="directorBioAr">السيرة الذاتية (عربي)</label>
+                        <textarea id="directorBioAr" rows="5" placeholder="نبذة عن المخرج"></textarea>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="directorBioEn">السيرة الذاتية (إنجليزي)</label>
+                        <textarea id="directorBioEn" rows="5" placeholder="Director biography in English"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cast Tab -->
+            <div id="cast" class="tab-content">
+                <div class="tab-header">
+                    <h2><i class="fas fa-users"></i> فريق العمل والممثلات</h2>
+                    <p>تحديث معلومات الممثلات وفريق العمل</p>
+                </div>
+                
+                <div class="cast-section">
+                    <h3>الممثلات</h3>
+                    <div class="cast-grid" id="castGrid">
+                        <!-- Cast members will be dynamically added here -->
+                    </div>
+                    <button id="addCastBtn" class="btn btn-secondary">
+                        <i class="fas fa-plus"></i> إضافة ممثل جديد
+                    </button>
+                </div>
+                
+                <div class="crew-section">
+                    <h3>فريق العمل</h3>
+                    <div class="crew-grid" id="crewGrid">
+                        <!-- Crew members will be dynamically added here -->
+                    </div>
+                    <button id="addCrewBtn" class="btn btn-secondary">
+                        <i class="fas fa-plus"></i> إضافة عضو فريق جديد
+                    </button>
+                </div>
+            </div>
+
+            <!-- Gallery Tab -->
+            <div id="gallery" class="tab-content">
+                <div class="tab-header">
+                    <h2><i class="fas fa-images"></i> إدارة معرض الصور</h2>
+                    <p>رفع وإدارة صور المعرض</p>
+                </div>
+                
+                <div class="upload-section">
+                    <h3>رفع صور جديدة</h3>
+                    <div class="upload-area" id="uploadArea">
+                        <div class="upload-content">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <p>اسحب الصور هنا أو انقر للاختيار</p>
+                            <small>PNG, JPG, WEBP حتى 10MB لكل صورة</small>
+                        </div>
+                        <input type="file" id="imageInput" multiple accept="image/*" style="display: none;">
+                    </div>
+                </div>
+                
+                <div class="gallery-management">
+                    <h3>الصور الحالية</h3>
+                    <div class="gallery-grid" id="currentGallery">
+                        <!-- Current images will be displayed here -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Press Kit Tab -->
+            <div id="press-kit" class="tab-content">
+                <div class="tab-header">
+                    <h2><i class="fas fa-file-alt"></i> الملف الصحفي</h2>
+                    <p>تحديث المعلومات والوثائق للملف الصحفي</p>
+                </div>
+                
+                <div class="form-grid">
+                    <div class="form-group full-width">
+                        <label for="pressSummaryAr">ملخص صحفي (عربي)</label>
+                        <textarea id="pressSummaryAr" rows="4" placeholder="ملخص صحفي عن الفيلم"></textarea>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="pressSummaryEn">ملخص صحفي (إنجليزي)</label>
+                        <textarea id="pressSummaryEn" rows="4" placeholder="Press summary in English"></textarea>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="productionInfoAr">معلومات الإنتاج (عربي)</label>
+                        <textarea id="productionInfoAr" rows="3" placeholder="معلومات عن إنتاج الفيلم"></textarea>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="productionInfoEn">معلومات الإنتاج (إنجليزي)</label>
+                        <textarea id="productionInfoEn" rows="3" placeholder="Production information in English"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Settings Tab -->
+            <div id="settings" class="tab-content">
+                <div class="tab-header">
+                    <h2><i class="fas fa-cog"></i> إعدادات الموقع</h2>
+                    <p>إعدادات عامة للموقع واللغة والاتصال</p>
+                </div>
+                
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="contactEmail1">البريد الإلكتروني الأول</label>
+                        <input type="email" id="contactEmail1" placeholder="tarekdewiri2017@gmail.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactEmail2">البريد الإلكتروني الثاني</label>
+                        <input type="email" id="contactEmail2" placeholder="dewiristudio1999@gmail.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactPhone1">رقم الهاتف الأول</label>
+                        <input type="tel" id="contactPhone1" placeholder="01224457888">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactPhone2">رقم الهاتف الثاني</label>
+                        <input type="tel" id="contactPhone2" placeholder="01285594006">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="defaultLanguage">اللغة الافتراضية</label>
+                        <select id="defaultLanguage">
+                            <option value="ar">العربية</option>
+                            <option value="en">English</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="primaryColor">اللون الأساسي</label>
+                        <input type="color" id="primaryColor" value="#C09A50">
+                    </div>
+                </div>
+                
+                <div class="backup-section">
+                    <h3>النسخ الاحتياطي والاستعادة</h3>
+                    <div class="backup-actions">
+                        <button id="exportDataBtn" class="btn btn-primary">
+                            <i class="fas fa-download"></i> تصدير البيانات
+                        </button>
+                        <button id="importDataBtn" class="btn btn-secondary">
+                            <i class="fas fa-upload"></i> استيراد البيانات
+                        </button>
+                        <input type="file" id="importFile" accept=".json" style="display: none;">
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Modal for adding cast/crew members -->
+        <div id="memberModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 id="modalTitle">إضافة عضو جديد</h3>
+                    <span class="close">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="memberNameAr">الاسم (عربي)</label>
+                        <input type="text" id="memberNameAr">
+                    </div>
+                    <div class="form-group">
+                        <label for="memberNameEn">الاسم (إنجليزي)</label>
+                        <input type="text" id="memberNameEn">
+                    </div>
+                    <div class="form-group">
+                        <label for="memberRole">الدور/المنصب</label>
+                        <input type="text" id="memberRole" placeholder="مثل:Nousa أو مخرج فوتوغرافي">
+                    </div>
+                    <div class="form-group">
+                        <label for="memberPhoto">صورة العضو</label>
+                        <input type="file" id="memberPhoto" accept="image/*">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button id="saveMemberBtn" class="btn btn-success">حفظ</button>
+                    <button id="cancelMemberBtn" class="btn btn-secondary">إلغاء</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-spinner">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>جاري الحفظ...</p>
+        </div>
+    </div>
+
+    <!-- Success/Error Messages -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <i class="toast-icon"></i>
+            <span class="toast-message"></span>
+        </div>
+    </div>
+
+    <script src="scripts/admin.js"></script>
+</body>
+</html>

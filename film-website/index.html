@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>يا مرايتي.. يا مرايتي.. مين أوحش مني! - Oh Mirror, Mirror... Who Is Worse Than Me!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/notifications.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="assets/ElDewiriStudioLogo.jpg" alt="El Dewiri Studio" class="logo">
+                <span class="studio-name">استوديو الدويري</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active" data-lang="ar">الرئيسية</a>
+                <a href="#home" class="nav-link" data-lang="en" style="display:none;">Home</a>
+                <a href="#about" class="nav-link" data-lang="ar">عن الفيلم</a>
+                <a href="#about" class="nav-link" data-lang="en" style="display:none;">About Film</a>
+                <a href="#director" class="nav-link" data-lang="ar">المخرج</a>
+                <a href="#director" class="nav-link" data-lang="en" style="display:none;">Director</a>
+                <a href="#cast-crew" class="nav-link" data-lang="ar">فريق العمل</a>
+                <a href="#cast-crew" class="nav-link" data-lang="en" style="display:none;">Cast & Crew</a>
+                <a href="#gallery" class="nav-link" data-lang="ar">معرض الصور</a>
+                <a href="#gallery" class="nav-link" data-lang="en" style="display:none;">Photo Gallery</a>
+                <a href="#press" class="nav-link" data-lang="ar">الملف الصحفي</a>
+                <a href="#press" class="nav-link" data-lang="en" style="display:none;">Press Kit</a>
+                <a href="#contact" class="nav-link" data-lang="ar">اتصل بنا</a>
+                <a href="#contact" class="nav-link" data-lang="en" style="display:none;">Contact Us</a>
+            </div>
+            <div class="nav-actions">
+                <button class="lang-toggle" onclick="toggleLanguage()">
+                    <span data-lang="ar">EN</span>
+                    <span data-lang="en" style="display:none;">AR</span>
+                </button>
+                <div class="hamburger" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="film-poster">
+                    <img src="assets/film-poster.jpg" alt="Film Poster" class="poster-image">
+                </div>
+                <h1 class="film-title-ar" data-lang="ar">يا مرايتي.. يا مرايتي.. مين أوحش مني!</h1>
+                <h1 class="film-title-en" data-lang="en" style="display:none;">Oh Mirror, Mirror... Who Is Worse Than Me!</h1>
+                <p class="film-subtitle" data-lang="ar">فيلم قصير - دراما نفسية - كوميديا_existential </p>
+                <p class="film-subtitle" data-lang="en" style="display:none;">Short Film - Psychological Drama - Existential Comedy</p>
+                <div class="film-meta">
+                    <span class="duration" data-lang="ar">24 دقيقة و 45 ثانية</span>
+                    <span class="duration" data-lang="en" style="display:none;">24 min 45 sec</span>
+                    <span class="year">2025</span>
+                    <span class="language" data-lang="ar">العربية (اللهجة المصرية)</span>
+                    <span class="language" data-lang="en" style="display:none;">Arabic (Egyptian Dialect)</span>
+                </div>
+                <div class="hero-actions">
+                    <button class="btn-primary" data-lang="ar">معاينة الآن</button>
+                    <button class="btn-primary" data-lang="en" style="display:none;">Watch Now</button>
+                    <button class="btn-secondary" data-lang="ar">معلومات أكثر</button>
+                    <button class="btn-secondary" data-lang="en" style="display:none;">More Info</button>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-lang="ar">عن الفيلم</h2>
+                <h2 class="section-title" data-lang="en" style="display:none;">About the Film</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="synopsis" data-lang="ar">
+                        <h3>ملخص الفيلم</h3>
+                        <p>قصة نفسية مؤثرة تستكشف عمق الذات الإنسانية من خلال حوار داخلي عميق بين ثلاث شخصيات نسائية تتجسد كنفس واحدة تتداخل فيها الشخصيات الثلاث - نوسة، روكة، ونوجة. في مشهد صادم وعاطفي عالي الحساسية، تواجه البطلة انعكاساتها الداخلية وتتسائل عن معنى الوجود وأوجه الشبه بالآخرين.</p>
+                    </div>
+                    <div class="synopsis" data-lang="en" style="display:none;">
+                        <h3>Film Synopsis</h3>
+                        <p>An intense psychological narrative that explores the depths of human identity through a profound internal dialogue among three female characters embodied as one. In a powerful and emotionally charged scene, the protagonist confronts her inner reflections and questions the meaning of existence and how we see others.</p>
+                    </div>
+                    <div class="director-statement" data-lang="ar">
+                        <h3>بيان المخرج</h3>
+                        <p>"هذا العمل هو رحلة استكشافية عميقة في أعماق النفس البشرية. أريد أن أصنع فيلماً يتحدث عن هويتنا وتعارضنا الداخلي من خلال لغة سينمائية شعرية تجذب المشاهد ليرى نفسه في المرآة."</p>
+                        <p class="director-name">- طارق الدويري، مخرج</p>
+                    </div>
+                    <div class="director-statement" data-lang="en" style="display:none;">
+                        <h3>Director's Statement</h3>
+                        <p>"This work is a profound journey into the depths of the human soul. I want to create a film that speaks about our identity and our inner conflict through a poetic cinematic language that draws the viewer to see himself in the mirror."</p>
+                        <p class="director-name">- Tarek El Dewiri, Director</p>
+                    </div>
+                </div>
+                <div class="about-sidebar">
+                    <div class="film-details">
+                        <h3 data-lang="ar">تفاصيل الفيلم</h3>
+                        <h3 data-lang="en" style="display:none;">Film Details</h3>
+                        <div class="detail-item">
+                            <span class="label" data-lang="ar">المدة</span>
+                            <span class="label" data-lang="en" style="display:none;">Duration</span>
+                            <span class="value">24:45</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label" data-lang="ar">سنة الإنتاج</span>
+                            <span class="label" data-lang="en" style="display:none;">Year</span>
+                            <span class="value">2025</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label" data-lang="ar">البلد</span>
+                            <span class="label" data-lang="en" style="display:none;">Country</span>
+                            <span class="value">مصر</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label" data-lang="ar">اللغة</span>
+                            <span class="label" data-lang="en" style="display:none;">Language</span>
+                            <span class="value">العربية</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label" data-lang="ar">النوع</span>
+                            <span class="label" data-lang="en" style="display:none;">Genre</span>
+                            <span class="value" data-lang="ar">دراما نفسية</span>
+                            <span class="value" data-lang="en" style="display:none;">Psychological Drama</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label" data-lang="ar">الوضعية</span>
+                            <span class="label" data-lang="en" style="display:none;">Status</span>
+                            <span class="value" data-lang="ar">قيد العمل - العرض الأول متاح</span>
+                            <span class="value" data-lang="en" style="display:none;">Work in Progress - World Premiere Available</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Director Section -->
+    <section id="director" class="director">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-lang="ar">المخرج</h2>
+                <h2 class="section-title" data-lang="en" style="display:none;">The Director</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="director-content">
+                <div class="director-photo">
+                    <img src="assets/director-photo.jpg" alt="Tarek El Dewiri" class="director-image">
+                </div>
+                <div class="director-info">
+                    <h3 class="director-name">طارق الدويري</h3>
+                    <h3 class="director-name-en" data-lang="en" style="display:none;">Tarek El Dewiri</h3>
+                    <p class="director-title" data-lang="ar">مخرج وكاتب سيناريو</p>
+                    <p class="director-title" data-lang="en" style="display:none;">Director & Screenwriter</p>
+                    <div class="director-bio" data-lang="ar">
+                        <p>مخرج وسيناريست مصري ذو خبرة في السينما المستقلة والسينما الفنية. حاصل على جائزة الدولة التشجيعية للسينما عام 2006 عن مشروعه الأول. تخرج من كلية الإعلام جامعة القاهرة بتقدير امتياز، وحصل على ماجستير الفنون المسرحية في الإخراج من أكاديمية الفنون. عمل كمخرج وصحفي في عدة وسائل إعلامية وخدمية، وهو الآن يطور مشروعه الجديد "يا مرايتي.. يا مرايتي.. مين أوحش مني!"</p>
+                    </div>
+                    <div class="director-bio" data-lang="en" style="display:none;">
+                        <p>Egyptian director and screenwriter with expertise in independent and artistic cinema. He received the State Encouragement Prize for Cinema in 2006 for his first project. Graduated from the Faculty of Media, Cairo University with honors, and obtained a Master of Arts in Theater Arts in Direction from the Academy of Arts. He worked as a director and journalist in several media outlets and services, and is currently developing his new project "Oh Mirror, Mirror... Who Is Worse Than Me!"</p>
+                    </div>
+                    <div class="filmography" data-lang="ar">
+                        <h4>الفيلموجرافيا</h4>
+                        <ul>
+                            <li><strong>2025</strong> - يا مرايتي.. يا مرايتي.. مين أوحش مني! (فيلم قصير)</li>
+                            <li><strong>2006</strong> - مشروعه الأول (جائزة الدولة التشجيعية)</li>
+                        </ul>
+                    </div>
+                    <div class="filmography" data-lang="en" style="display:none;">
+                        <h4>Filmography</h4>
+                        <ul>
+                            <li><strong>2025</strong> - Oh Mirror, Mirror... Who Is Worse Than Me! (Short Film)</li>
+                            <li><strong>2006</strong> - His First Project (State Encouragement Prize)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cast & Crew Section -->
+    <section id="cast-crew" class="cast-crew">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-lang="ar">فريق العمل</h2>
+                <h2 class="section-title" data-lang="en" style="display:none;">Cast & Crew</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="cast-crew-content">
+                <div class="cast-section">
+                    <h3 class="subsection-title" data-lang="ar">الممثلات</h3>
+                    <h3 class="subsection-title" data-lang="en" style="display:none;">Cast</h3>
+                    <div class="cast-grid">
+                        <div class="cast-member">
+                            <div class="member-photo">
+                                <img src="assets/nadine-emile.jpg" alt="Nadine Emile" class="actor-image">
+                            </div>
+                            <div class="member-info">
+                                <h4 class="member-name">نادين اميل</h4>
+                                <h4 class="member-name-en" data-lang="en" style="display:none;">Nadine Emile</h4>
+                                <p class="member-role" data-lang="ar">ناوسة</p>
+                                <p class="member-role" data-lang="en" style="display:none;">Nousa</p>
+                            </div>
+                        </div>
+                        <div class="cast-member">
+                            <div class="member-photo">
+                                <img src="assets/shimaa-fawzy.jpg" alt="Shimaa Fawzy" class="actor-image">
+                            </div>
+                            <div class="member-info">
+                                <h4 class="member-name">شيماء فوزي</h4>
+                                <h4 class="member-name-en" data-lang="en" style="display:none;">Shimaa Fawzy</h4>
+                                <p class="member-role" data-lang="ar">روكة</p>
+                                <p class="member-role" data-lang="en" style="display:none;">Rouka</p>
+                            </div>
+                        </div>
+                        <div class="cast-member">
+                            <div class="member-photo">
+                                <img src="assets/shaza-shereet.jpg" alt="Shaza Shereet" class="actor-image">
+                            </div>
+                            <div class="member-info">
+                                <h4 class="member-name">شذا شريت</h4>
+                                <h4 class="member-name-en" data-lang="en" style="display:none;">Shaza Shereet</h4>
+                                <p class="member-role" data-lang="ar">نوجة</p>
+                                <p class="member-role" data-lang="en" style="display:none;">Nouga</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="crew-section">
+                    <h3 class="subsection-title" data-lang="ar">فريق العمل التقني</h3>
+                    <h3 class="subsection-title" data-lang="en" style="display:none;">Technical Crew</h3>
+                    <div class="crew-grid">
+                        <div class="crew-member">
+                            <div class="member-info">
+                                <h4 class="member-name">هيثم المغربي</h4>
+                                <h4 class="member-name-en" data-lang="en" style="display:none;">Haitham El-Moghraby</h4>
+                                <p class="member-role" data-lang="ar">المساعد الأول للإخراج</p>
+                                <p class="member-role" data-lang="en" style="display:none;">1st Assistant Director</p>
+                            </div>
+                        </div>
+                        <div class="crew-member">
+                            <div class="member-info">
+                                <h4 class="member-name">ميشيل ابو زقم</h4>
+                                <h4 class="member-name-en" data-lang="en" style="display:none;">Michel Abou Zakhm</h4>
+                                <p class="member-role" data-lang="ar">فريق التصوير</p>
+                                <p class="member-role" data-lang="en" style="display:none;">Camera Team</p>
+                            </div>
+                        </div>
+                        <div class="crew-member">
+                            <div class="member-info">
+                                <h4 class="member-name">مع الطاقم الكامل</h4>
+                                <h4 class="member-name-en" data-lang="en" style="display:none;">Complete Team</h4>
+                                <p class="member-role" data-lang="ar">جميع الفرق التقنية</p>
+                                <p class="member-role" data-lang="en" style="display:none;">All Technical Teams</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-lang="ar">معرض الصور</h2>
+                <h2 class="section-title" data-lang="en" style="display:none;">Photo Gallery</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="gallery-content">
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all" data-lang="ar">الكل</button>
+                    <button class="filter-btn active" data-filter="all" data-lang="en" style="display:none;">All</button>
+                    <button class="filter-btn" data-filter="stills" data-lang="ar">لقطات من الفيلم</button>
+                    <button class="filter-btn" data-filter="stills" data-lang="en" style="display:none;">Film Stills</button>
+                    <button class="filter-btn" data-filter="behind" data-lang="ar">من وراء الكواليس</button>
+                    <button class="filter-btn" data-filter="behind" data-lang="en" style="display:none;">Behind the Scenes</button>
+                    <button class="filter-btn" data-filter="poster" data-lang="ar">الملصقات</button>
+                    <button class="filter-btn" data-filter="poster" data-lang="en" style="display:none;">Posters</button>
+                </div>
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- Gallery items will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Press Kit Section -->
+    <section id="press" class="press">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-lang="ar">الملف الصحفي</h2>
+                <h2 class="section-title" data-lang="en" style="display:none;">Press Kit</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="press-content">
+                <div class="press-info" data-lang="ar">
+                    <h3>معلومات التواصل الإعلامي</h3>
+                    <p>للحصول على المعلومات الصحفية، صور عالية الدقة، والبث المباشر للفيلم، يرجى التواصل مع:</p>
+                    <div class="press-contact">
+                        <p><strong>البريد الإلكتروني:</strong> tarekdewiri2017@gmail.com</p>
+                        <p><strong>الهاتف:</strong> +20 122 445 7888</p>
+                        <p><strong>هاتف إضافي:</strong> +20 128 559 4006</p>
+                    </div>
+                </div>
+                <div class="press-info" data-lang="en" style="display:none;">
+                    <h3>Media Contact Information</h3>
+                    <p>For press information, high-resolution images, and streaming access to the film, please contact:</p>
+                    <div class="press-contact">
+                        <p><strong>Email:</strong> tarekdewiri2017@gmail.com</p>
+                        <p><strong>Phone:</strong> +20 122 445 7888</p>
+                        <p><strong>Additional Phone:</strong> +20 128 559 4006</p>
+                    </div>
+                </div>
+                <div class="press-downloads">
+                    <a href="assets/press-kit.pdf" class="download-btn" download>
+                        <span data-lang="ar">تحميل الملف الصحفي (PDF)</span>
+                        <span data-lang="en" style="display:none;">Download Press Kit (PDF)</span>
+                    </a>
+                    <a href="assets/high-res-images.zip" class="download-btn" download>
+                        <span data-lang="ar">تحميل الصور عالية الدقة</span>
+                        <span data-lang="en" style="display:none;">Download High-Res Images</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-lang="ar">اتصل بنا</h2>
+                <h2 class="section-title" data-lang="en" style="display:none;">Contact Us</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-lang="ar">استوديو الدويري</h3>
+                    <h3 data-lang="en" style="display:none;">El Dewiri Studio</h3>
+                    <p class="studio-description" data-lang="ar">مبادرة إبداعية مستقلة</p>
+                    <p class="studio-description" data-lang="en" style="display:none;">Independent Creative Initiative</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <h4 data-lang="ar">البريد الإلكتروني</h4>
+                            <h4 data-lang="en" style="display:none;">Email</h4>
+                            <a href="mailto:tarekdewiri2017@gmail.com">tarekdewiri2017@gmail.com</a>
+                            <a href="mailto:dewiristudio1999@gmail.com">dewiristudio1999@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <h4 data-lang="ar">الهواتف</h4>
+                            <h4 data-lang="en" style="display:none;">Phone Numbers</h4>
+                            <a href="tel:+201224457888">+20 122 445 7888</a>
+                            <a href="tel:+201285594006">+20 128 559 4006</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form class="form">
+                        <div class="form-group">
+                            <label for="name" data-lang="ar">الاسم</label>
+                            <label for="name" data-lang="en" style="display:none;">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-lang="ar">البريد الإلكتروني</label>
+                            <label for="email" data-lang="en" style="display:none;">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" data-lang="ar">الموضوع</label>
+                            <label for="subject" data-lang="en" style="display:none;">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-lang="ar">الرسالة</label>
+                            <label for="message" data-lang="en" style="display:none;">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" data-lang="ar">إرسال الرسالة</button>
+                        <button type="submit" class="btn-primary" data-lang="en" style="display:none;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/ElDewiriStudioLogo.jpg" alt="El Dewiri Studio" class="footer-logo-img">
+                    <div class="footer-studio-info">
+                        <h3 data-lang="ar">استوديو الدويري</h3>
+                        <h3 data-lang="en" style="display:none;">El Dewiri Studio</h3>
+                        <p data-lang="ar">مبادرة إبداعية مستقلة</p>
+                        <p data-lang="en" style="display:none;">Independent Creative Initiative</p>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4 data-lang="ar">روابط سريعة</h4>
+                        <h4 data-lang="en" style="display:none;">Quick Links</h4>
+                        <ul>
+                            <li><a href="#home" data-lang="ar">الرئيسية</a><a href="#home" data-lang="en" style="display:none;">Home</a></li>
+                            <li><a href="#about" data-lang="ar">عن الفيلم</a><a href="#about" data-lang="en" style="display:none;">About Film</a></li>
+                            <li><a href="#director" data-lang="ar">المخرج</a><a href="#director" data-lang="en" style="display:none;">Director</a></li>
+                            <li><a href="#gallery" data-lang="ar">معرض الصور</a><a href="#gallery" data-lang="en" style="display:none;">Photo Gallery</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4 data-lang="ar">تواصل معنا</h4>
+                        <h4 data-lang="en" style="display:none;">Connect With Us</h4>
+                        <ul>
+                            <li><a href="mailto:tarekdewiri2017@gmail.com">tarekdewiri2017@gmail.com</a></li>
+                            <li><a href="tel:+201224457888">+20 122 445 7888</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-lang="ar">© 2025 استوديو الدويري. جميع الحقوق محفوظة.</p>
+                <p data-lang="en" style="display:none;">© 2025 El Dewiri Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="gallery-modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <img id="modalImage" src="" alt="Gallery Image">
+            <div class="modal-nav">
+                <button class="modal-prev">‹</button>
+                <button class="modal-next">›</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/data-loader.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/gallery.js"></script>
+    <script src="scripts/animations.js"></script>
+</body>
+</html>

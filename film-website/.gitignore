@@ -1,0 +1,121 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+.output/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.cache
+
+# Backup files
+*.backup
+*.bak
+*.old
+*.orig
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Package files
+*.tar.gz
+*.zip
+*.rar
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Deployment files (if any)
+.deploy/
+.vercel/
+.netlify/
+
+# Local development
+.local/
+
+# Compressed files
+*.7z
+*.gz
+*.bz2
+*.xz
+
+# Certificate files
+*.pem
+*.key
+*.crt
+
+# API keys and sensitive data
+config/secrets.js
+secrets.json
+private-keys/
+
+# Admin panel uploads (if saved locally)
+uploads/
+user-uploads/
+
+# Generated files
+generated/
+build/
+dist/
+
+# Cache directories
+.cache/
+.parcel-cache/
+
+# Backup data
+backups/
+archive/
+
+# Documentation builds
+docs/build/
+docs/.vitepress/cache/
+
+# Local server files
+server.log
+error.log
+
+# Temporary upload directories
+temp-uploads/
+tmp-uploads/
+
+# Keep these files
+!assets/.gitkeep
+!scripts/validate.js
+!scripts/backup.js
+!scripts/compress.js
+
+# Ignore generated sitemap from deployment
+sitemap-generated.xml
